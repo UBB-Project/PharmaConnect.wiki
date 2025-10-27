@@ -6,7 +6,7 @@ First things first. Run the docker-compose.yml file.
 
  * IOS: navigate to the project directory in the terminal ( with ```cd``` ) until you arrive at the ```Pharma Connect``` project. Do a ```ls``` and you should see ( at this moment) ``` backend frontend docker-compose.yml```. If you see the ```docker-compose.yml``` you can write ```docker compose up``` and everything should work. If not, consider Docker Desktop ( might run into some problems here, let me know if so. It requires some modification of a file. Not hard but i have to ask around how. )
 
- * Linux: save as IOS, but no Docker Desktop... That is cringe :)
+ * Linux: bro...
 
 ## Connecting 
 
