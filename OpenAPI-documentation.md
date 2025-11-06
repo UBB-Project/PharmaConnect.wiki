@@ -6,7 +6,7 @@ We are going to use [springdoc-openapi v2.8.14](https://springdoc.org/) for Mave
 <br>
 
 ## Where to find the docs
-Documentation for each endpoint can be accessed after running the program at: 
+Documentation for each endpoint can be accessed ***after the backend is running**: 
  * [swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html#/) 
  * https://localhost:8080/swagger-ui/index.html 
 
