@@ -11,11 +11,15 @@ This ensures a more global-friendly UI and sets the foundation for adding additi
 
 * Added a language selector dropdown in Header.jsx with the following behavior:
 
-* Select a language → UI updates dynamically without page reload.
+> * Select a language → UI updates dynamically without page reload.
 
-* Fallback language: English, used if a translation key is missing.
+> * Fallback language: English, used if a translation key is missing.
 
-* Supports lazy-loading translation files via i18next-http-backend.
+> * Supports lazy-loading translation files via i18next-http-backend.
+
+* Translation files structure
+* * `/public/locales/en.json` – English translations
+* * `/public/locales/ro.json` – Romanian translations
 
 ## Usage Instructions:
 
@@ -39,15 +43,15 @@ To add more translations or support additional languages:
 
 ### 1. Translation files:
 
- * Located in `/public/locales/<language-code>/`.
+ * Located in `/public/locales/`.
 
- * Example: /public/locales/en/common.json and /public/locales/ro/common.json.
+ * Example: /public/locales/en.json and /public/locales/ro.json.
 
  * Add new key-value pairs for any new text to translate.
 
 ### 2. Adding a new language:
 
-* Create a folder for the new language, e.g.,` /public/locales/es/` for Spanish.
+* Create a new JSON file for the language, e.g.,` /public/locales/es.json` for Spanish.
 
 * Copy the existing translation files and provide translations for each key.
 
@@ -60,7 +64,7 @@ To add more translations or support additional languages:
  
 `const { t } = useTranslation();`
  
-`<h1>{t('header.title')}</h1>` (or simply title)
+`<h1>{t('header.title')}</h1>`
 
 
 ## References / Files Changed
@@ -69,6 +73,6 @@ To add more translations or support additional languages:
 
 `i18n.js`– i18next configuration
 
-`/public/locales/en/*.json` – English translations
+`/public/locales/en.json` – English translations
 
-`/public/locales/ro/*.json` – Romanian translations
+`/public/locales/ro.json` – Romanian translations
