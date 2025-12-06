@@ -8,3 +8,6 @@ Welcome to the PharmaConnect wiki!
 
 ## OpenAPI
 [API documentation](../wiki/OpenAPI-documentation)
+
+## Scrapper
+[Web Scrapper](../wiki/Scrapper-Docs)
